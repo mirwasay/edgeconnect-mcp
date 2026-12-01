@@ -2,7 +2,6 @@
 ## What it is
 How internet-bound traffic is told apart from fabric traffic and where it goes: backhaul, local breakout or a cloud security service. Also SaaS optimization, SaaS NAT and the cloud-service pages that steer internet traffic.
 ## Docs
-- [Internet Traffic](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/internet-traffic/) - what counts as internet traffic (9.7)
 - [Internal Subnets](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/internal-subnets/) - internal subnet list, non-default routes, segments (9.7)
 - [Business Intent Overlays](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/bios/) - breakout policy order, link selection, IP SLA (9.7)
 - [Internet traffic best practice](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/internet-traffic) - routing public IPs back to a data center (all)
