@@ -7,6 +7,7 @@ The Peer Priority tab and template: a per-spoke list of hubs with a priority and
 - [Basic setup](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/basic-setup) - template group, reading the route table (all)
 - [Peer Priority routing options](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/peer-priority-routing-options) - route selection order, with or without advertise metric (all)
 - [Advertise Metric](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/advertise-metric) - return-path steering, HA pairs (all)
+- [Peer Priority with VRRP Site/Cluster tracking](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/peer-priority-with-vrrp-sitecluster-tracking-96) - HA pairs with tracking on: one shared template, equal metrics (9.6+)
 - [Without Advertise Metric](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/no-advertise-metric) - what the core sees when it is off (all)
 - [Peer Priority explorer](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/peer-priority-explorer) - template layouts per region (all)
 ## Key facts

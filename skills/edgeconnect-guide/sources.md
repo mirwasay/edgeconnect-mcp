@@ -12,7 +12,7 @@ The six places the cards link into. Every card link is checked against the page 
 ## 2. Techdocs other guides and PDFs
 
 - URL: [User Guides](https://arubanetworking.hpe.com/techdocs/sdwan/user-guides/)
-- Good for: version-specific Orchestrator user guide PDFs (9.1.1 to 9.7.0), supplemental guides (advanced segmentation, management services, zone-based firewall), Orchestrator-SP and Air-Gap guides, troubleshooting and white papers. The [Best Practices, Tech Tips, and Other Guides](https://arubanetworking.hpe.com/techdocs/sdwan/docs/best-practices/) page lists further tips.
+- Good for: version-specific Orchestrator user guide PDFs (9.1.1 to 9.7.2), supplemental guides (advanced segmentation, management services, zone-based firewall), Orchestrator-SP and Air-Gap guides, troubleshooting and white papers. The [Best Practices, Tech Tips, and Other Guides](https://arubanetworking.hpe.com/techdocs/sdwan/docs/best-practices/) page lists further tips.
 - Versions: one PDF per release, so use it when a card says behaviour changed between versions.
 - How to read: same as section 1; PDFs are large, so fetch with a character limit and search for the section.
 
