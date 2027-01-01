@@ -2,7 +2,7 @@
 ## What it is
 Firewall protection profiles (FPP) add DoS and spoofing defence per segment and zone: threshold rules for flow rate, concurrent flows and half-open TCP, plus allowlist, blocklist and baseline-learning thresholds (Auto rate limit, Smart burst).
 ## Docs
-- [Firewall Protection Profiles](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/fw-protection-profiles/) - baseline learning, Auto rate limit, Smart burst, per-appliance setup (9.7)
+- [Firewall Protection Profiles](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/fw-protection-profiles/) - baseline learning, Auto rate limit, Smart burst, per-appliance setup (9.7)
 - [Firewall Protection Profiles Template](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/templates/fppt/) - profile fields, DoS thresholds, profile mappings (9.7)
 - [Protection Profile Top Talkers](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/fpp-top-talkers/) - who triggers thresholds (9.7)
 - [Protection Profile Trends](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/protection-profile-trends/) - threshold hits over time (9.7)

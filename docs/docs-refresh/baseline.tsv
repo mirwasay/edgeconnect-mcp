@@ -93,6 +93,8 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/advisories/instructions/	Spe
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/best-practices/	Best Practices, Tech Tips, and Other Guides	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/	Deployment Guides	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/deploy-html/	Deployment Guides (HTML)	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/deploy-html/equinix/	Deploy Equinix with EdgeConnect Virtual Appliances	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/deploy-html/megaport/	Deploy Megaport with EdgeConnect SD-WAN	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/deploy-html/usb-ztp/	USB-Based Zero Touch Provisioning	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/deployments/deploy-pdf/	Deployment Guides (PDF)	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/eula/	Support (EULAs, Warranties, Lifecycle, Open Source Disclosures)	ok
@@ -125,6 +127,7 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch-install-upgrade/upgrade
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/	Using SD-WAN Orchestrator	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/	Administration	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/general/	Administration > General Settings	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/general/adv-sec-settings/	Advanced Security Settings	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/general/appliance-ip-allow-list/	Appliance IP Allow List	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/general/appliance-password-settings/	Appliance Password Settings	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/administration/general/appliance-user-accts/	Appliance Users	ok
@@ -199,7 +202,6 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/n
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/ospf/	OSPF Tab	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/peer-priority/	Peer Priority Tab	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/pppoe/	PPPoE Tab	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/regions/	Regions	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/routes/	Routes Tab	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/routing-seg/	Routing Segmentation	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/schedule-auto-mtu/	Schedule Auto MTU Discovery	ok
@@ -212,34 +214,23 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/v
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/vxlan/	VXLAN Tab	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/wccp/	WCCP Tab	uncertain
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/	Configuration > Overlays & Security	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/adv-sec-settings/	Advanced Security Settings	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/appliance-security-policies/	Appliance Security Policies	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/appliance-wizard/	Appliance Wizard	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/apply-overlays/	Apply Overlays	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/bios/	Business Intent Overlays	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/cipher-settings/	Cipher Settings	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/clients-table/	Clients Table	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/cloud-portal/	Cloud Portal	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/dep-profiles/	Deployment Profiles	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/deploy-edgeha/	Deployment - EdgeHA	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/discoverd-appliances/	Discovered Appliances	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/end-entity-tab/	End Entity Certificates Tab	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/fw-protection-profiles/	Firewall Protection Profiles	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/fw-zones/	Firewall Zone Definition	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/global-firewall-policies/	Global Firewall Policies	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/hubs/	Hubs	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ids-ips-profiles/	Signature Profiles	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ids/	Intrusion Detection/Prevention System	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/inbound-port-forwarding/	Inbound Port Forwarding	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/interface-labels/	Interface Labels	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/internal-subnets/	Internal Subnets	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ipsec-psk/	Schedule IPSec Key Rotation	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/licenses/	Licenses	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/nac/	Network Access Control (NAC)	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/preconfiguration/	Preconfigure Appliances	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/roles/	Roles	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/regions/	Regions	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/route-labels/	Route Labels	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/secure-web-services/	Secure Web Services	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ssl-ca-certs/	SSL WAN Optimization CA Certificates Tab	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ssl-certs/	SSL WAN Optimization Certificates	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/trust-store/	Trust Store	ok
@@ -347,15 +338,19 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/reporting/me
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/reporting/schedule-run/	Schedule and Run Reports	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/reporting/scheduled-historical/	Scheduled and Historical Jobs	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/reporting/view-reports/	View Reports	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/	Monitoring > Security	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/	Monitoring > Security Insights & Experience	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/applications/	Applications - SSE	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/firewall-drops/	Firewall Drops	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/flow-baseline-trends/	Flow Baseline Trends	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/flow-baselines/	Flow Baselines	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/fpp-top-talkers/	Protection Profile Top Talkers	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/internal-ip-reputation/	Internal IP Reputation	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/network-experience/	Network Experience - SSE	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/protection-profile-trends/	Protection Profile Trends	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/secure-web-services-top-talkers/	Secure Web Services Top Talkers	ok
-https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/security-log-viewer/	Security Log Viewer	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/security-logs/	Security Logs	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/trusted-sources/	Trusted Sources - SSE	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/users/	Users - SSE	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/	Monitoring > Summary	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/alarms/	Alarms	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/appliance-power-consumption/	Appliance Power Consumption	ok
@@ -363,6 +358,8 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/dash
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/health-map/	Health Map	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/route-label-status/	Route Label Status	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/routenexthop/	Route Next Hops	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/sase-dashboard/	SASE Dashboard	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/sse-dashboard-topology-widget/	SSE Dashboard Topology Widget	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/summary/topology-legend/	Topology	uncertain
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/tunnel-health/	Monitoring > Tunnel Health	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/tunnel-health/jitter-summary/	Jitter Summary	ok
@@ -422,6 +419,51 @@ https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/orchestrator/sw-setup/s
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/orchestrator/sw-setup/timezone-jobs/	Timezone for Scheduled Jobs	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/orchestrator/sw-setup/upgrade-orch/	Upgrade Orchestrator Software	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/sase-copilot/	SASE Copilot	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/	Security	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/	Security > Appliance Security	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/appliance-firewall-policies/	Appliance Firewall Policies	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/clients/	Clients	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/fw-protection-profiles/	Firewall Protection Profiles	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/fw-zones/	Firewall Zone Definition	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/global-firewall-policies/	Global Firewall Policies	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/ids-ips-profiles/	Signature Profiles	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/ids/	IDS/IPS	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/inbound-port-forwarding/	Inbound Port Forwarding	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/nac/	NAC	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/roles/	Roles	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/secure-web-services/	Secure Web Services	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/	Security > SSE Applications	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/application-tags/	Application Tags	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/internet-categories/	Internet Categories	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/network-destinations/	Network Destinations	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/private-applications/	Private Applications	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-applications/saas-applications/	SaaS Applications	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/	Security > SSE Policy	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/device-postures/	Device Postures	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/external-web/	External Web	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/file-security/	File Security	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/git/	Git	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/identities/	Identities	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/locations/	Locations	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/rdp/	RDP	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/rules/	Rules	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/source-ips/	Source IPs	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/ssh-range/	SSH Range	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/ssh/	SSH	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/ssl-exclusions/	SSL Exclusions	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/time-ranges/	Time Ranges	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-policy/web-app/	Web App	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/	Security > SSE Settings	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/agent-settings/	Agent Settings	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/certificate-management/	Certificates	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/connectors/	Connectors	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/customization/	Customization	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/enrolled-agents/	Enrolled Agents	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/identity-providers/	Identity Providers	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/log-streaming/	Log Streaming	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/partner-integrations/	Partner Integrations	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/provisioned-users/	Provisioned Users	ok
+https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/sse-settings/workspace-settings/	Workspace Settings	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/support/	Support	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/support/reporting/	Support > Reporting	ok
 https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/support/reporting/appliance-hardware-debug/	Appliance Hardware Debug	ok
