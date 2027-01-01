@@ -2,10 +2,10 @@
 ## What it is
 Intrusion detection and prevention on EdgeConnect: copies of traffic matched by a firewall rule with the Inspect action are checked against signatures that Orchestrator downloads from the Cloud Portal. Signature profiles choose what happens per rule (drop, inspect, allow), and a mode per appliance (IDS only, IPS-Performant, IPS-Inline, off) decides whether threats are only reported or also blocked.
 ## Docs
-- [Intrusion Detection/Prevention System](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ids/) - modes, prerequisites, applying IDS/IPS, auto updates, signature history (9.7)
-- [Signature Profiles](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/ids-ips-profiles/) - default profiles, rule actions, creating profiles (9.7)
-- [Appliance Security Policies](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/appliance-security-policies/) - the Inspect action that sends traffic to IDS/IPS (9.7)
-- [Security Log Viewer](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/security-log-viewer/) - threat events on Orchestrator (9.7)
+- [IDS/IPS](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/ids/) - modes, prerequisites, applying IDS/IPS, auto updates, signature history (9.7)
+- [Signature Profiles](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/ids-ips-profiles/) - default profiles, rule actions, creating profiles (9.7)
+- [Appliance Firewall Policies](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/appliance-firewall-policies/) - the Inspect action that sends traffic to IDS/IPS (9.7)
+- [Security Logs](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/security-logs/) - threat events on Orchestrator (9.7)
 - [Security Features Guide](https://arubanetworking.hpe.com/techdocs/sdwan-PDFs/docs/tips/Security-Guide-9.5-Release-latest.pdf) - IDS/IPS operation, license and resource needs, signature categories (9.5)
 - [Orchestrator and EdgeConnect Logging](https://arubanetworking.hpe.com/techdocs/sdwan/docs/white-paper/) - IDS/IPS syslog format and JSON export (9.5)
 ## Key facts

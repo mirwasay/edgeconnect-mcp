@@ -2,7 +2,7 @@
 ## What it is
 Regions group sites; regional routing controls how routes are exchanged inside and between regions across the fabric, and lets each region have its own overlay settings.
 ## Docs
-- [Regions](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/network/regions/) - enable regional routing, add and edit regions (9.7)
+- [Regions](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/regions/) - enable regional routing, add and edit regions (9.7)
 - [Regional Routing (RR) best practice](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/regional-routing-rr) - on versus off, route table limits (all)
 - [BGP ASN Global Pool best practice](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/bgp-asn-global-pool) - ASN pool is required with RR (all)
 ## Key facts

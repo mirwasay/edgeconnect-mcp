@@ -6,6 +6,7 @@ Looking at live and recent traffic flows, and pulling statistics (real-time, tim
 - [Flow Monitoring](https://arubanetworking.hpe.com/techdocs/sdwan/docs/troubleshooting/flow_monitoring/) - reading flow details: overlay, application, routing, stats (9.7)
 - [Statistics Retention](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/orchestrator/sw-setup/stats-retention/) - per-statistic collection and minute, hour, day retention (9.7)
 - [Stats Collector Configuration](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/orchestrator/sw-setup/stats-collector/) - separate collector for stats (9.7)
+- [Set Up Distributed Stats Collector](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch-install-upgrade/set-up-stats-coll/) - self-hosted collector setup for Orchestrator 9.2.1 to 9.5.x (9.5)
 - [Active and Recent Flows best practice](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/active-and-recent-flows) - saved filters, one-way flows, direction convention (all)
 - [Orch Tips and Tricks](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/orch-tips-and-tricks) - troubleshooting tabs and useful table columns (all)
 - [REST API Monitoring](https://developer.arubanetworks.com/edgeconnect/docs/monitoring) - statistic types, naming, polling guidelines (9.3)

@@ -2,8 +2,8 @@
 ## What it is
 Zone-based firewall (ZBFW): zones are named on Orchestrator and attached to interfaces and overlays, and security policies decide which zone-to-zone traffic is allowed, denied or sent to IDS/IPS. With routing segmentation on, policies live per segment pair.
 ## Docs
-- [Firewall Zones](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/fw-zones/) - zone naming and default zone behaviour (9.7)
-- [Appliance Security Policies](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/overlays/appliance-security-policies/) - matrix and table views, rule fields, segmentation behaviour (9.7)
+- [Firewall Zones](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/fw-zones/) - zone naming and default zone behaviour (9.7)
+- [Appliance Firewall Policies](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/security/appliance-security/appliance-firewall-policies/) - matrix and table views, rule fields, segmentation behaviour (9.7)
 - [Security Policies Template](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/configuration/templates/security-policies/) - template version, implicit drop logging, wildcard matching (9.7)
 - [Firewall Drops](https://arubanetworking.hpe.com/techdocs/sdwan/docs/orch/monitoring/security/firewall-drops/) - drop statistics per zone pair (9.7)
 - [ZBFW/Segment/ACL tips](https://developer.arubanetworks.com/edgeconnect/v0.0.0/docs/zbfw-tips-and-tricks) - rule limits, end-to-end evaluation, ACL logic (all)
